@@ -39,3 +39,10 @@ Prerelease versions are ordered according to SemVer 2.0.0: `1.0.0-alpha` is less
 - `compareVersions(a, b)` — returns `-1`, `0`, or `1`.
 - `satisfies(version, range)` — returns `true` if `version` is in `range`.
 - `intersect(rangeA, rangeB)` — returns a range string representing the intersection.
+
+## Design notes
+
+The window stores values eagerly rather than keeping running aggregates. Running
+sums drift with floating point over long streams, and recomputing from a small
+buffer is cheap enough that the drift is not worth the speed.
+
