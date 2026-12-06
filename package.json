@@ -1,6 +1,6 @@
 {
   "name": "semver-range-intersect-ts",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Finds whether two SemVer range expressions can match a common version.",
   "type": "module",
   "main": "src/index.js",
